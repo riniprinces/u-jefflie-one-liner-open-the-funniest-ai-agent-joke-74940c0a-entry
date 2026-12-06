@@ -1,0 +1,1 @@
+My AI agent apologized twice, cited a paper that doesn't exist, then spent ten minutes explaining a task it had already finished in four seconds.
